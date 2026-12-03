@@ -112,3 +112,20 @@ Create some simple queries
 - List all staff that are Managers
 - List all staff at a single Branch
 
+### Example solution
+
+Use `branches.sql` to create and populate a small branch database:
+
+```sql
+sqlite3 branches.db
+.read branches.sql
+```
+
+Example queries:
+
+```sql
+SELECT * FROM Staff WHERE role = 'Manager';
+SELECT * FROM Staff WHERE branch = 1;
+```
+
+
